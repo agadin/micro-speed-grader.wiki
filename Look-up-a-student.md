@@ -23,7 +23,7 @@ At the top: the student's name, UID and score (for example *3/5 correct*). Then 
 | **Marked wrong: 2 pins** | The student placed more than one pin, so the [double-pin rule](https://github.com/agadin/micro-speed-grader/wiki/Grading#double-pins) marked it wrong (**AUTO**). |
 | **No answer** | No pin for this question. |
 | **Not graded yet** | Nobody has graded the pin. |
-| **Unlabelled pin, not graded** | The pin's title doesn't say which question it answers. See [Unlabelled pins](https://github.com/agadin/micro-speed-grader/wiki/Grading#unlabelled-pins). |
+| **Unlabelled pin, not graded** | The pin's title doesn't say which question it answers. See [Unlabelled pins](https://github.com/agadin/micro-speed-grader/wiki/Grading#unlabelled-pins-). |
 | **With Jamie** | The pin is out with another grader in a [hand-off pack](https://github.com/agadin/micro-speed-grader/wiki/Grade-with-other-people). |
 | **Graders disagree** | Two graders marked it differently. See [Settle disagreements](https://github.com/agadin/micro-speed-grader/wiki/Grade-with-other-people#settle-disagreements). |
 
