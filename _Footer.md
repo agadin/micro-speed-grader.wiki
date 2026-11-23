@@ -1,0 +1,1 @@
+These pages are also in the app: **Help ▸ Micro Speed Grader Help**. They are written from [docs/help](https://github.com/agadin/micro-speed-grader/blob/main/docs/help); to suggest a change, [open an issue](https://github.com/agadin/micro-speed-grader/issues).
